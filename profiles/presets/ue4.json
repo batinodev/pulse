@@ -1,0 +1,11 @@
+{
+  "id": "ue4",
+  "title": "Unreal Engine 4",
+  "en": "Use a moderate texture pool for older Unreal games.",
+  "tr": "Eski Unreal oyunları için orta boyutlu doku belleği kullanır.",
+  "cap": 90,
+  "fraction": 0.7,
+  "commit": 24576,
+  "reserve": 1,
+  "engine": "ue"
+}

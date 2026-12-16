@@ -1,0 +1,12 @@
+{
+  "name": "Skyrim SE · DXVK",
+  "executable": "SkyrimSE.exe",
+  "options": {
+    "fg": true,
+    "cap": 60,
+    "strip": true,
+    "lod": "Medium",
+    "pool": true,
+    "mode": "Balanced"
+  }
+}

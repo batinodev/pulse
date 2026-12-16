@@ -1,0 +1,11 @@
+{
+  "id": "world",
+  "title": "Open World · DXVK",
+  "en": "Reserve extra memory for world streaming.",
+  "tr": "Açık dünya verilerinin yüklenmesi için ek bellek ayırır.",
+  "cap": 60,
+  "fraction": 0.6,
+  "commit": 32768,
+  "reserve": 2,
+  "engine": "dxvk"
+}

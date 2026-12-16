@@ -1,0 +1,11 @@
+{
+  "id": "survival",
+  "title": "4 / 6 / 8 GB VRAM",
+  "en": "Limit reported DXVK memory conservatively on small GPUs.",
+  "tr": "Düşük bellekli kartlarda DXVK üzerinden bildirilen belleği sınırlar.",
+  "cap": 45,
+  "fraction": 0.52,
+  "commit": 24576,
+  "reserve": 2,
+  "engine": "dxvk"
+}

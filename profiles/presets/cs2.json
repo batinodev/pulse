@@ -1,0 +1,11 @@
+{
+  "id": "cs2",
+  "title": "Counter-Strike 2",
+  "en": "Pass a competitive frame limit directly to Source 2.",
+  "tr": "Rekabetçi oyun için kare hızını Source 2 komutuyla sınırlar.",
+  "cap": 240,
+  "fraction": 0.75,
+  "commit": 20480,
+  "reserve": 1,
+  "engine": "source"
+}

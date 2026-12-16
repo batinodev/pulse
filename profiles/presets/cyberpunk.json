@@ -1,0 +1,11 @@
+{
+  "id": "cyberpunk",
+  "title": "Cyberpunk 2077",
+  "en": "Leave VRAM headroom for ray tracing. Adjust crowd density in game.",
+  "tr": "Işın izleme için ekran belleğinde pay bırakır. Kalabalık yoğunluğunu oyundan ayarlayın.",
+  "cap": 45,
+  "fraction": 0.5,
+  "commit": 36864,
+  "reserve": 2,
+  "engine": "native"
+}

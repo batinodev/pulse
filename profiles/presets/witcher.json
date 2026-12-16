@@ -1,0 +1,11 @@
+{
+  "id": "witcher",
+  "title": "The Witcher 3 · DXVK",
+  "en": "Balance shader workers and texture memory.",
+  "tr": "Gölgelendirici iş parçacıklarıyla doku belleğini dengeler.",
+  "cap": 60,
+  "fraction": 0.7,
+  "commit": 24576,
+  "reserve": 2,
+  "engine": "dxvk"
+}

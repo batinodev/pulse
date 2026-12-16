@@ -1,0 +1,11 @@
+{
+  "id": "skyrim",
+  "title": "Skyrim SE · DXVK",
+  "en": "Use a 60 FPS ceiling for physics stability.",
+  "tr": "Fizik tutarlılığı için en fazla 60 FPS kullanır.",
+  "cap": 60,
+  "fraction": 0.72,
+  "commit": 20480,
+  "reserve": 1,
+  "engine": "dxvk"
+}

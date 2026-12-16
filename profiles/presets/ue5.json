@@ -1,0 +1,11 @@
+{
+  "id": "ue5",
+  "title": "Unreal Engine 5",
+  "en": "Set a streaming pool and frame cap through Unreal launch commands.",
+  "tr": "Unreal başlatma komutlarıyla doku belleğini ve kare hızını sınırlar.",
+  "cap": 60,
+  "fraction": 0.65,
+  "commit": 32768,
+  "reserve": 2,
+  "engine": "ue"
+}

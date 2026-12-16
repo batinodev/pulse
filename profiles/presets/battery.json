@@ -1,0 +1,11 @@
+{
+  "id": "battery",
+  "title": "DXVK · 30 FPS",
+  "en": "Reduce rendering demand on battery power.",
+  "tr": "Pille kullanımda görüntü işleme yükünü azaltır.",
+  "cap": 30,
+  "fraction": 0.55,
+  "commit": 16384,
+  "reserve": 3,
+  "engine": "dxvk"
+}

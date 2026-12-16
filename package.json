@@ -1,0 +1,57 @@
+{
+  "name": "pulse-engine",
+  "productName": "Pulse",
+  "version": "2.1.0",
+  "description": "Desktop game session controller and hardware monitor",
+  "author": "Pulse contributors",
+  "license": "MIT",
+  "main": "out/electron/main.js",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc && vite build --base ./",
+    "dev": "npm run build && electron .",
+    "test": "tsc && node --test out/tests/engine.js",
+    "dist": "npm run build && electron-builder",
+    "schema": "tsc && node out/tests/schema.js"
+  },
+  "build": {
+    "appId": "org.pulse.engine",
+    "files": [
+      "out/electron/**",
+      "dist/**",
+      "profiles/**"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    },
+    "directories": {
+      "output": "release"
+    }
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5",
+    "@fontsource-variable/jetbrains-mono": "^5",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10",
+    "electron": "45.7.0",
+    "electron-builder": "^26.0.12",
+    "lucide-react": "^0.550.0",
+    "postcss": "^8",
+    "prettier": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwindcss": "^3.4",
+    "typescript": "~5.9.3",
+    "vite": "^7"
+  },
+  "dependencies": {
+    "zod": "^4"
+  }
+}

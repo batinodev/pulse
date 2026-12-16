@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "executable": {
+      "type": "string",
+      "pattern": "^[\\w .-]+$"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "basalt": {
+          "default": false,
+          "type": "boolean"
+        },
+        "fg": {
+          "type": "boolean"
+        },
+        "pool": {
+          "type": "boolean"
+        },
+        "strip": {
+          "type": "boolean"
+        },
+        "cap": {
+          "type": "integer",
+          "minimum": 20,
+          "maximum": 500
+        },
+        "lod": {
+          "type": "string",
+          "enum": [
+            "Low",
+            "Medium",
+            "Ultra-Lite"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "Balanced",
+            "Aggressive"
+          ]
+        },
+        "shared": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "name",
+    "executable",
+    "options"
+  ],
+  "additionalProperties": false
+}

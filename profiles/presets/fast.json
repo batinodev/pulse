@@ -1,0 +1,11 @@
+{
+  "id": "fast",
+  "title": "DXVK · 144 Hz",
+  "en": "Target high refresh displays with extra compiler capacity.",
+  "tr": "Yüksek yenileme hızlı ekranlar için derlemeye ek işlem gücü ayırır.",
+  "cap": 144,
+  "fraction": 0.77,
+  "commit": 24576,
+  "reserve": 1,
+  "engine": "dxvk"
+}

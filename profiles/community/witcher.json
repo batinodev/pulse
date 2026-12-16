@@ -1,0 +1,12 @@
+{
+  "name": "The Witcher 3 · DXVK",
+  "executable": "witcher3.exe",
+  "options": {
+    "fg": true,
+    "cap": 45,
+    "strip": true,
+    "lod": "Ultra-Lite",
+    "pool": true,
+    "mode": "Aggressive"
+  }
+}

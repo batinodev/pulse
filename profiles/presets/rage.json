@@ -1,0 +1,11 @@
+{
+  "id": "rage",
+  "title": "Red Dead Redemption 2 · RAGE",
+  "en": "Reserve memory for streaming. DXVK applies only to compatible D3D games.",
+  "tr": "Doku yüklemeye bellek ayırır. DXVK yalnızca uyumlu D3D oyunlarında çalışır.",
+  "cap": 60,
+  "fraction": 0.68,
+  "commit": 28672,
+  "reserve": 2,
+  "engine": "native"
+}

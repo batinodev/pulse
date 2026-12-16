@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tr": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cap": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 360
+    },
+    "fraction": {
+      "type": "number",
+      "minimum": 0.25,
+      "maximum": 0.85
+    },
+    "commit": {
+      "type": "integer",
+      "minimum": 8192,
+      "maximum": 65536
+    },
+    "reserve": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "engine": {
+      "type": "string",
+      "enum": [
+        "ue",
+        "dxvk",
+        "source",
+        "native"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "en",
+    "tr",
+    "title",
+    "cap",
+    "fraction",
+    "commit",
+    "reserve",
+    "engine"
+  ],
+  "additionalProperties": false
+}

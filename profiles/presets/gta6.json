@@ -1,0 +1,11 @@
+{
+  "id": "gta6",
+  "title": "GTA 6 · Unofficial PC port",
+  "en": "High memory demand. Check commit headroom before launch.",
+  "tr": "Yüksek bellek ihtiyacı için başlatmadan önce sanal bellek payını kontrol edin.",
+  "cap": 45,
+  "fraction": 0.55,
+  "commit": 40960,
+  "reserve": 2,
+  "engine": "native"
+}
